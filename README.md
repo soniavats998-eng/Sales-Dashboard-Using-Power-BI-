@@ -23,6 +23,11 @@ sales performance and business insights.
 - Top 5 Selling Products
 - Interactive Slicers for Region, Category and Product
 
+## Dashboard Preview
+
+The complete dashboard preview is available
+in the uploaded PDF file.
+
 ## Dataset
 Retail Sales Dataset containing 200 sales records.
 
